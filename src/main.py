@@ -27,6 +27,12 @@ def main() -> None:
     print(resultado["situacao"].value_counts())
     print(f"\nPlanilha com abas gerada em: {arquivo_saida}")
 
+    resultado = conciliar_dataframes(
+    df_a_norm,
+    df_b_norm,
+    comparar_valor=True,
+    tolerancia_valor=0.02,
+)
 
 if __name__ == "__main__":
     main()
