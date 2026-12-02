@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📊 Conciliador de Planilhas & Status (Python + Pandas)
 
 Ferramenta em Python e Pandas para padronizar, cruzar e auditar duas planilhas (`.xlsx` ou `.csv`), identificando divergências de status, diferenças de valor e itens ausentes entre bases.
